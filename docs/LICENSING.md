@@ -1,13 +1,13 @@
 # Licensing and data access
 
-The PBISC-authored code in this repository is released under the
+The PBiSC-authored code in this repository is released under the
 [MIT License](../LICENSE). The license covers the code only. It does not grant
 permission to redistribute the source studies, the aggregated training data or
 model artifacts.
 
 The diffusion adaptation's upstream MIT notice is reproduced unchanged in
 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md). That notice covers the stated
-upstream project; it is not a license declaration for the whole PBISC repository
+upstream project; it is not a license declaration for the whole PBiSC repository
 or the training datasets.
 
 The data release carries source-level rights information in

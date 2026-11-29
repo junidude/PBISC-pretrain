@@ -1,7 +1,7 @@
 # Code publication checklist
 
 The owner made this repository public on 28 November 2026 under the MIT License,
-as the companion of the PBISC code repository. Publication remains an explicit
+as the companion of the PBiSC code repository. Publication remains an explicit
 owner action: passing tests does not authorize a release.
 
 Before a public release:
@@ -10,7 +10,7 @@ Before a public release:
   downloaded metadata with restricted information, model weights, samples, logs,
   credentials, new runtime machine paths, caches, and run outputs. Review any
   historical paths retained inside checksum-bound source provenance explicitly.
-- Choose the PBISC-authored code license and preserve the exact upstream MIT
+- Choose the PBiSC-authored code license and preserve the exact upstream MIT
   notice. Review study-specific rights independently of the code license.
 - Confirm repository title, author/corporate-author metadata, version, citation,
   and any paper/DOI links with the owner. Do not invent publication metadata.

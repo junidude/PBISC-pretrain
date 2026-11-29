@@ -6,7 +6,7 @@ Higher-priority user and host instructions still apply.
 
 ## Scope and autonomy
 
-Keep this repository focused on reproducible PBISC pretraining. Preserve the
+Keep this repository focused on reproducible PBiSC pretraining. Preserve the
 pinned data revision, hashes, measurement semantics, numeric configuration, and
 checkpoint contract. Do not silently substitute datasets, panels, models,
 precisions, or training schedules. Keep manuscript, adaptation, evaluation, and

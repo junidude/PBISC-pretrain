@@ -1,6 +1,6 @@
 # PBISC-pretrain
 
-Single-GPU PBISC-Diffusion pretraining with a pinned corpus, bundled gene
+Single-GPU PBiSC-Diffusion pretraining with a pinned corpus, bundled gene
 contexts, relative training profiles, and verified checkpoint resume.
 
 The requested experiment matrix has **15 fresh runs**: 7k, 8k and 10k genes,

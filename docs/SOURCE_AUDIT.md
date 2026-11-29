@@ -6,7 +6,7 @@ The original v0.1.0 source map remains the extraction baseline. `provenance/matr
 
 # Source extraction and scientific contract
 
-This repository extracts the PBISC-Diffusion pretraining dependency closure from
+This repository extracts the PBiSC-Diffusion pretraining dependency closure from
 the existing portable release, with explicit updates from the active Model 8
 implementation. It excludes adaptation campaigns, figure builders, manuscript
 sources, downloaded expression data, and model checkpoints.

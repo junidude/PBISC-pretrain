@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the reviewed PBISC-pretrain software version and the PBISC manuscript when available."
+message: "Please cite the reviewed PBISC-pretrain software version and the PBiSC manuscript when available."
 title: "PBISC-pretrain"
 version: "0.2.0"
 type: software

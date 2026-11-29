@@ -1,15 +1,15 @@
 # Third-party notices
 
-The Model 8 denoiser and diffusion loop were independently adapted for PBISC
+The Model 8 denoiser and diffusion loop were independently adapted for PBiSC
 from the architecture and algorithms in the following MIT-licensed project:
 
 - Project: `PhilSid/sparse-data-diffusion`
 - Repository: https://github.com/PhilSid/sparse-data-diffusion
 - Reference commit: `1d5423c13477f2a52269a6f79113b45c6af5510f`
 
-The PBISC adaptation adds conditional bulk/depth inputs, a three-state
+The PBiSC adaptation adds conditional bulk/depth inputs, a three-state
 measurement contract, measured-only BCE/L2 losses, strict data provenance,
-and native PBISC E2 streaming/checkpointing. It does not vendor the upstream
+and native PBiSC E2 streaming/checkpointing. It does not vendor the upstream
 repository.
 
 ## Upstream license
