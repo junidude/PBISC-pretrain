@@ -90,5 +90,6 @@ panels and changed widths need fresh training.
 See [source audit](docs/SOURCE_AUDIT.md), [matrix validation](provenance/matrix_validation.json), [independent matrix review](docs/MATRIX_REVIEW.md),
 [reproducibility](docs/REPRODUCIBILITY.md), [licensing](docs/LICENSING.md), and the
 [publication checklist](docs/PUBLISHING.md). Datasets, credentials, checkpoints,
-generated cells and run logs stay outside Git. The code is released under the
-[MIT License](LICENSE); upstream notices are retained.
+generated cells and run logs stay outside Git. The code is free for noncommercial use under the
+[PolyForm Noncommercial License 1.0.0](LICENSE); commercial use requires a
+separate license. Upstream notices are retained.

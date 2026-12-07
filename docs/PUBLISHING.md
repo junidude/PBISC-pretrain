@@ -1,7 +1,8 @@
 # Code publication checklist
 
 The owner made this repository public on 28 November 2026 under the MIT License,
-as the companion of the PBiSC code repository. Publication remains an explicit
+as the companion of the PBiSC code repository. Commits after `139c26a` use the
+PolyForm Noncommercial License 1.0.0. Publication remains an explicit
 owner action: passing tests does not authorize a release.
 
 Before a public release:
