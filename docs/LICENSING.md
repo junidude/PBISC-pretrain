@@ -4,8 +4,7 @@ The PBiSC-authored code in this repository is released under the
 [PolyForm Noncommercial License 1.0.0](../LICENSE). You may use, change and
 share it for noncommercial purposes, as the license defines them. Commercial
 use requires a separate license; please contact the corresponding authors of
-the PBiSC manuscript. Commits up to `139c26a` were released under the MIT License.
-The license covers the code only. It does not grant
+the PBiSC manuscript. The license covers the code only. It does not grant
 permission to redistribute the source studies, the aggregated training data or
 model artifacts.
 
